@@ -1,0 +1,9 @@
+{
+  "display_name": "Launchpad Pro",
+  "grid_cols": 8,
+  "grid_rows": 8,
+  "control_cc_top_row": [106, 107, 108, 109, 110, 111, 112, 113],
+  "control_cc_bottom_row": [20, 21, 22, 23, 24, 25, 26, 27],
+  "control_cc_left_column": [29, 30, 31, 32, 33, 34, 35, 36],
+  "control_cc_right_column": [19, 29, 39, 49, 59, 69, 79, 89]
+}

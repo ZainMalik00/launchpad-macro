@@ -1,0 +1,37 @@
+{
+  "launchpad_type": "mk2",
+  "macros": {
+    "13": {
+      "type": "app",
+      "path": "C:\\Windows\\System32\\calc.exe",
+      "name": "Calculator"
+    },
+    "62": {
+      "type": "app",
+      "path": "C:\\Windows\\System32\\mspaint.exe",
+      "name": "Paint"
+    },
+    "83": {
+      "type": "command",
+      "command": "explorer",
+      "name": "File Explorer"
+    }
+  },
+  "colors": {
+    "default": 60,
+    "app": 5,
+    "script": 21,
+    "command": 13,
+    "mode_button": 62,
+    "mode_button_animation": 21
+  },
+  "animations": {
+    "modes": [
+      "rainbow",
+      "wave_horizontal",
+      "wave_vertical",
+      "radial"
+    ]
+  },
+  "mode_switcher_button": 19
+}

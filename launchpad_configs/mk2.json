@@ -1,0 +1,9 @@
+{
+  "display_name": "Launchpad MK2",
+  "grid_cols": 8,
+  "grid_rows": 8,
+  "control_cc_top_row": [104, 105, 106, 107, 108, 109, 110, 111],
+  "control_cc_bottom_row": [],
+  "control_cc_left_column": [],
+  "control_cc_right_column": [19, 29, 39, 49, 59, 69, 79, 89]
+}
